@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>A Letter For You 💌</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700&family=Pacifico&display=swap"
+        rel="stylesheet"
+    >
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body class="letter-page">
+
+
+    <!-- FLOATING DECORATIONS -->
+
+    <div class="letter-decoration l-one">♡</div>
+
+    <div class="letter-decoration l-two">✦</div>
+
+    <div class="letter-decoration l-three">🎀</div>
+
+    <div class="letter-decoration l-four">💗</div>
+
+
+
+    <main class="letter-container">
+
+
+        <!-- HEADER -->
+
+        <div class="letter-header">
+
+            <p>
+                ONE LAST THING...
+            </p>
+
+            <h1>
+                A Letter
+                <span>For You 💌</span>
+            </h1>
+
+        </div>
+
+
+
+        <!-- ENVELOPE -->
+
+        <div
+            class="envelope-area"
+            id="envelopeArea"
+        >
+
+            <div
+                class="envelope"
+                id="envelope"
+                onclick="openLetter()"
+            >
+
+
+                <!-- LETTER INSIDE -->
+
+                <div class="letter-paper">
+
+                    <div class="paper-decoration">
+                        ♡
+                    </div>
+
+                    <p>
+                        To my favorite person...
+                    </p>
+
+                </div>
+
+
+                <!-- ENVELOPE BODY -->
+
+                <div class="envelope-body"></div>
+
+
+                <!-- FLAP -->
+
+                <div class="envelope-flap"></div>
+
+
+                <!-- HEART SEAL -->
+
+                <div class="envelope-seal">
+                    💗
+                </div>
+
+
+            </div>
+
+
+            <p
+                class="envelope-hint"
+                id="envelopeHint"
+            >
+                Tap the envelope to open it 💌
+            </p>
+
+        </div>
+
+
+
+        <!-- LETTER -->
+
+        <section
+            class="actual-letter"
+            id="actualLetter"
+        >
+
+
+            <div class="paper-top">
+
+                <span>December 8, 2026</span>
+
+                <span>♡</span>
+
+            </div>
+
+
+            <div class="letter-content">
+
+                <h2>
+                    Happy 19th Birthday,
+                    love. 💗
+                </h2>
+
+
+                <p>
+                    Today is your day, and I hope
+                    you know just how special you are.
+                </p>
+
+
+                <p>
+                    Nineteen years of you existing in
+                    this world, and somehow I'm lucky
+                    enough to be one of the people who
+                    gets to know, love, and appreciate you.
+                </p>
+
+
+                <p>
+                    I know I don't always have the
+                    perfect words to say what I feel.
+                    Sometimes I joke around, sometimes
+                    I annoy you, and sometimes I probably
+                    make things more complicated than
+                    they need to be.
+                </p>
+
+
+                <p>
+                    But underneath all of that, there is
+                    one thing I hope you never forget:
+                    <strong>
+                        I genuinely care about you.
+                    </strong>
+                </p>
+
+
+                <p>
+                    I love the little things about you.
+                    The way you laugh. The way you talk.
+                    The random things you say. The moments
+                    when you're being completely yourself.
+                </p>
+
+
+                <p>
+                    And I love the memories we've already
+                    made together — even the simple ones
+                    that might not seem important at first.
+                    Somehow, those are the moments I end up
+                    remembering the most.
+                </p>
+
+
+                <p>
+                    As you enter another year of your life,
+                    I hope you become even more confident
+                    in the person you're becoming.
+                </p>
+
+
+                <p>
+                    I hope you chase the things you want.
+                    I hope you discover new things about
+                    yourself. I hope you meet people who
+                    appreciate your heart and remind you
+                    how valuable you are.
+                </p>
+
+
+                <p>
+                    And whenever life gets difficult,
+                    I hope you remember that you don't
+                    have to have everything figured out.
+                    You're allowed to grow slowly.
+                    You're allowed to make mistakes.
+                    You're allowed to rest.
+                </p>
+
+
+                <p>
+                    Most importantly, I hope you continue
+                    being you.
+                </p>
+
+
+                <p>
+                    Thank you for being part of my life.
+                    Thank you for the conversations,
+                    the laughs, the memories, and even
+                    the little moments that we sometimes
+                    don't realize are special until later.
+                </p>
+
+
+                <p>
+                    I don't know exactly what the future
+                    has waiting for us, but I know that
+                    I'm grateful for every moment that
+                    brought me here with you.
+                </p>
+
+
+                <p class="final-letter-line">
+                    So here's to 19. 🎂
+                </p>
+
+
+                <p class="final-letter-line">
+                    Here's to more memories,
+                    more laughs, more random conversations,
+                    and hopefully many more birthdays
+                    together.
+                </p>
+
+
+                <p class="signature-message">
+                    Happy birthday, my love. 💗
+                    <br>
+                    You deserve all the happiness
+                    this world can give.
+                </p>
+
+
+                <div class="signature">
+
+                    With love,
+
+                    <span>
+                        Z. ♡
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <!-- BOTTOM -->
+
+            <div class="letter-bottom">
+
+                <div class="tiny-hearts">
+                    ♡ ✦ ♡ ✦ ♡
+                </div>
+
+
+                <button
+                    class="letter-continue"
+                    onclick="goToScreen5()"
+                >
+                    One more surprise... 🎁
+                </button>
+
+            </div>
+
+
+        </section>
+
+
+    </main>
+
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
